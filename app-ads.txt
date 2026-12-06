@@ -1,0 +1,2 @@
+# app-ads.txt for Pixel Palace
+# Paste the lines from the Unity LevelPlay dashboard here (LevelPlay > app-ads.txt).
